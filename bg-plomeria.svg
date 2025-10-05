@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="bgTitle bgDesc">
+  <title id="bgTitle">Fondo temático de plomería</title>
+  <desc id="bgDesc">Patrón abstracto de tuberías y gotas que sirve como fondo</desc>
+  <defs>
+    <linearGradient id="pipe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d6efd"/>
+      <stop offset="1" stop-color="#0aa34f"/>
+    </linearGradient>
+    <linearGradient id="droplet" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#bfe8ff"/>
+      <stop offset="1" stop-color="#7fd0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#f7fbff"/>
+  <!-- Pipes -->
+  <g opacity="0.55" stroke="url(#pipe)" stroke-width="16" fill="none">
+    <path d="M-50 120 H500 v160 h300 v-140 h400 v200 h350" />
+    <path d="M0 420 H300 v-100 h420 v200 h420 v-80 h380" />
+    <path d="M-40 720 H420 v-140 h380 v160 h450" />
+  </g>
+  <!-- Pipe joints -->
+  <g opacity="0.35" fill="url(#pipe)">
+    <circle cx="500" cy="280" r="10"/><circle cx="800" cy="240" r="10"/><circle cx="1200" cy="440" r="10"/>
+    <circle cx="300" cy="320" r="10"/><circle cx="720" cy="520" r="10"/><circle cx="1140" cy="520" r="10"/>
+  </g>
+  <!-- Droplets -->
+  <g opacity="0.45">
+    <path d="M1400 180c28 34 44 62 44 86 0 25-20 46-44 46-24 0-44-21-44-46 0-24 16-52 44-86z" fill="url(#droplet)"/>
+    <path d="M200 640c28 34 44 62 44 86 0 25-20 46-44 46-24 0-44-21-44-46 0-24 16-52 44-86z" fill="url(#droplet)"/>
+  </g>
+</svg>
